@@ -12,12 +12,14 @@
     "index.d.ts"
   ],
   "scripts": {
-    "test": "WARN_EXIT=1 jest --coverage -w 2"
+    "test": "npm run test:types && WARN_EXIT=1 jest --coverage -w 2",
+    "test:types": "tsc --project tsconfig.test.json"
   },
   "devDependencies": {
     "chai": "^4.1.1",
     "jest": "^27.0.6",
-    "prettier": "^2.3.2"
+    "prettier": "^2.3.2",
+    "typescript": "4.9.5"
   },
   "prettier": {
     "arrowParens": "always",
